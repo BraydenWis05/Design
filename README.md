@@ -23,7 +23,3 @@ Then ask for any UI work, or invoke it with `/design`.
 Principles on hierarchy, space, color, interaction and type live in [`references/`](references), summarized from the books listed in [`READING.md`](READING.md).
 
 See [`SKILL.md`](SKILL.md) for the full instructions.
-
-## License
-
-MIT
