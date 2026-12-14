@@ -12,7 +12,7 @@ Most useful from that collection, by topic:
 | Timing and feedback | *Interaction Design Best Practices: Mastering Time, Responsiveness, and Behavior* | `references/interaction.md` |
 | Consistency | *Consistency in UI Design: Creativity Without Confusion* | `references/interaction.md` |
 | Usability basics | *Introduction to Good Usability* | `references/interaction.md`, `references/typography.md` |
-| Typography | *Web UI Trends Present & Future: Dramatic Typography* | `references/type-and-systems.md` |
+| Typography | *Web UI Trends Present & Future: Dramatic Typography* | `references/typography.md` |
 | Style guides | *The Critical Components of Web UI Style Guides* | `references/design-systems.md` |
 | Scanning, content-first | *Web UI Design for the Human Eye* | `references/hierarchy-and-space.md`, `references/content-and-copy.md` |
 | Checkout | *Designing A Checkout Flow That Converts* | `references/components.md` |
