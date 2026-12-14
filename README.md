@@ -20,6 +20,22 @@ Then ask for any UI work, or invoke it with `/design`.
 4. **Composition and craft**: strong scale contrast, deliberate asymmetry, real copy, tuned typography.
 5. **Self-check**: could you guess the object from a screenshot?
 
-Principles on hierarchy, space, color, interaction and type live in [`references/`](references), summarized from the books listed in [`READING.md`](READING.md).
+## What's inside
+
+| File | What it covers |
+|---|---|
+| [`SKILL.md`](SKILL.md) | The method: source object, tokens, banned defaults, composition, final check |
+| [`references/ai-slop.md`](references/ai-slop.md) | 35 overused AI-design patterns and what to do instead |
+| [`references/bad-ui.md`](references/bad-ui.md) | 61 usability failures to catch before shipping |
+| [`references/hierarchy-and-space.md`](references/hierarchy-and-space.md) | Ranking, scan patterns, Gestalt, spacing, grids, density |
+| [`references/color.md`](references/color.md) | Palettes, roles, OKLCH tints, contrast, dark themes |
+| [`references/typography.md`](references/typography.md) | Choosing, pairing, sizing and setting type |
+| [`references/content-and-copy.md`](references/content-and-copy.md) | Writing interface copy, banned phrases |
+| [`references/components.md`](references/components.md) | How to design buttons, forms, cards, tables, dialogs and more |
+| [`references/interaction.md`](references/interaction.md) | Timing, states, feedback, motion, consistency |
+| [`references/accessibility.md`](references/accessibility.md) | WCAG 2.2 AA in practice |
+| [`references/responsive-and-mobile.md`](references/responsive-and-mobile.md) | Mobile first, layouts, touch, performance |
+| [`references/design-systems.md`](references/design-systems.md) | Tokens, style tiles, component libraries |
+| [`READING.md`](READING.md) | Where the principles came from |
 
 See [`SKILL.md`](SKILL.md) for the full instructions.

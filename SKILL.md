@@ -79,23 +79,39 @@ These are the fingerprints of generated design. Do not use any of them unless th
 
 ## 6. References
 
-Load these when the task needs them:
+Load the pages the task needs. Always read the two review pages before handing off.
 
-- `references/hierarchy-and-space.md`: ranking elements, macro/micro space, target sizes
-- `references/color.md`: color meaning, combining, roles, contrast
-- `references/interaction.md`: response-time budgets, feedback, motion, consistency
-- `references/type-and-systems.md`: type pairing and building a style guide for larger work
+**Always, before handing off:**
+- `references/ai-slop.md`: 35 overused AI-design patterns, why they happen, what to do instead, and a self-audit score
+- `references/bad-ui.md`: 61 usability failures (navigation, forms, feedback, interruptions, dark patterns, mobile)
 
-The source object makes it distinctive; the references keep it usable. When they conflict, usability wins.
+**When designing:**
+- `references/hierarchy-and-space.md`: ranking elements, scan patterns, Fitts's law, Gestalt grouping, spacing scale, grids, alignment, density
+- `references/color.md`: process, color meaning, harmonies, roles and tokens, tints with OKLCH, contrast, dark themes, data color
+- `references/typography.md`: choosing and pairing faces, scales, fluid type, leading, measure, tracking, typographic details
+- `references/content-and-copy.md`: writing for scanning, voice from the object, interface copy rules, banned phrases
+
+**When building:**
+- `references/components.md`: buttons, forms, cards, nav, tabs, dialogs, tables, search, empty states, loading, checkout and more
+- `references/interaction.md`: response-time budgets, states, feedback, motion durations and easing, consistency, task flows
+- `references/accessibility.md`: semantics, keyboard, contrast, images, forms, dynamic content, testing (WCAG 2.2 AA)
+- `references/responsive-and-mobile.md`: mobile first, intrinsic layouts, container queries, nav, thumb reach, touch, performance
+
+**For larger work:**
+- `references/design-systems.md`: mood boards, style tiles, tokens, component docs, keeping the system alive
+
+The source object makes it distinctive; the references keep it usable. When they conflict, usability wins and the look adapts.
 
 ## 7. Check before you finish
 
 Answer these honestly. If any answer is "no", fix it before handing off.
 
 1. Could someone guess the source object from a screenshot?
-2. If you swapped the copy for another product, would it still look specific, or generic?
-3. Did you use any banned default? If so, is it justified in the token comment?
-4. Is there exactly one signature moment?
-5. Does it work at 375px wide and with keyboard only?
+2. What's the ai-slop.md score? (0–1 fine, 2–3 justify each, 4+ start over)
+3. Any bad-ui.md violations left?
+4. If you swapped the copy for another product, would it still look specific, or generic?
+5. Did you use any banned default? If so, is it justified in the token comment?
+6. Is there exactly one signature moment?
+7. Does it work at 320px wide and with keyboard only?
 
 When handing off, state the source object in one line so the user can push back on the idea, not just the pixels.
