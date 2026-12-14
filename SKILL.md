@@ -77,7 +77,18 @@ These are the fingerprints of generated design. Do not use any of them unless th
 - Respect `prefers-reduced-motion` and keep semantic HTML.
 - Load fonts from a real source (Google Fonts, Bunny Fonts, or system stacks) and give a fallback.
 
-## 6. Check before you finish
+## 6. References
+
+Load these when the task needs them:
+
+- `references/hierarchy-and-space.md`: ranking elements, macro/micro space, target sizes
+- `references/color.md`: color meaning, combining, roles, contrast
+- `references/interaction.md`: response-time budgets, feedback, motion, consistency
+- `references/type-and-systems.md`: type pairing and building a style guide for larger work
+
+The source object makes it distinctive; the references keep it usable. When they conflict, usability wins.
+
+## 7. Check before you finish
 
 Answer these honestly. If any answer is "no", fix it before handing off.
 

@@ -20,6 +20,8 @@ Then ask for any UI work, or invoke it with `/design`.
 4. **Composition and craft**: strong scale contrast, deliberate asymmetry, real copy, tuned typography.
 5. **Self-check**: could you guess the object from a screenshot?
 
+Principles on hierarchy, space, color, interaction and type live in [`references/`](references), summarized from the books listed in [`READING.md`](READING.md).
+
 See [`SKILL.md`](SKILL.md) for the full instructions.
 
 ## License
